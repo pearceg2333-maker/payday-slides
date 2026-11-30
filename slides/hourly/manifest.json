@@ -1,0 +1,827 @@
+{
+  "series": "What $X an hour actually takes home",
+  "note": "Example numbers from the Payday Planner tax code: 2026 federal tax, single filer, standard deduction, 40 hours a week, no state income tax. Post in the order listed, one set per day. Every caption says Pearce built the app; keep that line.",
+  "order": [
+    "hourly-20",
+    "hourly-15",
+    "hourly-25",
+    "hourly-18",
+    "hourly-30",
+    "hourly-17",
+    "hourly-22",
+    "hourly-16",
+    "hourly-35",
+    "hourly-19",
+    "hourly-40",
+    "hourly-21",
+    "hourly-28",
+    "hourly-23",
+    "hourly-50",
+    "hourly-24",
+    "hourly-45",
+    "hourly-26",
+    "hourly-32",
+    "hourly-27",
+    "hourly-60"
+  ],
+  "items": [
+    {
+      "id": "hourly-20",
+      "marker": "$20 an hour",
+      "wage": 20,
+      "title": "What $20 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/20-an-hour/",
+      "instagram": {
+        "caption": "What $20 an hour actually takes home in 2026. About $1,369 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #20anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-20/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-20/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-20/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-20/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-20/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-20/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $20 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #20anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-20/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-20/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-20/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-20/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-20/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-20/6.jpg"
+        ]
+      },
+      "text": "$20 an hour is $41,600 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,369 every two weeks, or $2,967 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $20 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $800 a week, $1,600 every two weeks, $3,467 a month, $41,600 a year.",
+        "Taxes per year: federal income tax $2,812, Social Security $2,579, Medicare $603, total $5,994.",
+        "Take-home: $1,369 every two weeks, $2,967 a month, $35,606 a year.",
+        "A sample split of one paycheck: save $205.42, invest $136.95, spend $1,027.08.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-15",
+      "marker": "$15 an hour",
+      "wage": 15,
+      "title": "What $15 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/15-an-hour/",
+      "instagram": {
+        "caption": "$15 an hour is $31,200 a year on paper. Here's what actually hits your bank. About $1,048 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #15anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-15/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-15/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-15/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-15/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-15/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-15/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $15 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #15anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-15/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-15/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-15/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-15/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-15/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-15/6.jpg"
+        ]
+      },
+      "text": "$15 an hour is $31,200 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,048 every two weeks, or $2,271 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $15 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $600 a week, $1,200 every two weeks, $2,600 a month, $31,200 a year.",
+        "Taxes per year: federal income tax $1,564, Social Security $1,934, Medicare $452, total $3,951.",
+        "Take-home: $1,048 every two weeks, $2,271 a month, $27,249 a year.",
+        "A sample split of one paycheck: save $157.21, invest $104.81, spend $786.03.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-25",
+      "marker": "$25 an hour",
+      "wage": 25,
+      "title": "What $25 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/25-an-hour/",
+      "instagram": {
+        "caption": "Making $25 an hour? Here's the real paycheck math. About $1,691 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #25anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-25/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-25/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-25/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-25/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-25/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-25/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $25 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #25anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-25/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-25/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-25/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-25/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-25/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-25/6.jpg"
+        ]
+      },
+      "text": "$25 an hour is $52,000 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,691 every two weeks, or $3,664 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $25 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $1,000 a week, $2,000 every two weeks, $4,333 a month, $52,000 a year.",
+        "Taxes per year: federal income tax $4,060, Social Security $3,224, Medicare $754, total $8,038.",
+        "Take-home: $1,691 every two weeks, $3,664 a month, $43,962 a year.",
+        "A sample split of one paycheck: save $253.63, invest $169.09, spend $1,268.13.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-18",
+      "marker": "$18 an hour",
+      "wage": 18,
+      "title": "What $18 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/18-an-hour/",
+      "instagram": {
+        "caption": "What $18 an hour actually takes home in 2026. About $1,241 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #18anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-18/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-18/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-18/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-18/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-18/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-18/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $18 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #18anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-18/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-18/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-18/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-18/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-18/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-18/6.jpg"
+        ]
+      },
+      "text": "$18 an hour is $37,440 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,241 every two weeks, or $2,689 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $18 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $720 a week, $1,440 every two weeks, $3,120 a month, $37,440 a year.",
+        "Taxes per year: federal income tax $2,313, Social Security $2,321, Medicare $543, total $5,177.",
+        "Take-home: $1,241 every two weeks, $2,689 a month, $32,263 a year.",
+        "A sample split of one paycheck: save $186.13, invest $124.09, spend $930.67.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-30",
+      "marker": "$30 an hour",
+      "wage": 30,
+      "title": "What $30 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/30-an-hour/",
+      "instagram": {
+        "caption": "$30 an hour is $62,400 a year on paper. Here's what actually hits your bank. About $2,012 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #30anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-30/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-30/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-30/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-30/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-30/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-30/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $30 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #30anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-30/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-30/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-30/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-30/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-30/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-30/6.jpg"
+        ]
+      },
+      "text": "$30 an hour is $62,400 a year on paper. After federal income tax, Social Security and Medicare, it's about $2,012 every two weeks, or $4,360 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $30 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $1,200 a week, $2,400 every two weeks, $5,200 a month, $62,400 a year.",
+        "Taxes per year: federal income tax $5,308, Social Security $3,869, Medicare $905, total $10,082.",
+        "Take-home: $2,012 every two weeks, $4,360 a month, $52,318 a year.",
+        "A sample split of one paycheck: save $301.84, invest $201.23, spend $1,509.18.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-17",
+      "marker": "$17 an hour",
+      "wage": 17,
+      "title": "What $17 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/17-an-hour/",
+      "instagram": {
+        "caption": "Making $17 an hour? Here's the real paycheck math. About $1,177 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #17anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-17/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-17/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-17/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-17/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-17/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-17/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $17 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #17anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-17/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-17/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-17/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-17/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-17/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-17/6.jpg"
+        ]
+      },
+      "text": "$17 an hour is $35,360 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,177 every two weeks, or $2,549 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $17 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $680 a week, $1,360 every two weeks, $2,947 a month, $35,360 a year.",
+        "Taxes per year: federal income tax $2,063, Social Security $2,192, Medicare $513, total $4,768.",
+        "Take-home: $1,177 every two weeks, $2,549 a month, $30,592 a year.",
+        "A sample split of one paycheck: save $176.49, invest $117.66, spend $882.46.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-22",
+      "marker": "$22 an hour",
+      "wage": 22,
+      "title": "What $22 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/22-an-hour/",
+      "instagram": {
+        "caption": "What $22 an hour actually takes home in 2026. About $1,498 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #22anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-22/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-22/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-22/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-22/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-22/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-22/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $22 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #22anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-22/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-22/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-22/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-22/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-22/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-22/6.jpg"
+        ]
+      },
+      "text": "$22 an hour is $45,760 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,498 every two weeks, or $3,246 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $22 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $880 a week, $1,760 every two weeks, $3,813 a month, $45,760 a year.",
+        "Taxes per year: federal income tax $3,311, Social Security $2,837, Medicare $664, total $6,812.",
+        "Take-home: $1,498 every two weeks, $3,246 a month, $38,948 a year.",
+        "A sample split of one paycheck: save $224.70, invest $149.80, spend $1,123.51.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-16",
+      "marker": "$16 an hour",
+      "wage": 16,
+      "title": "What $16 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/16-an-hour/",
+      "instagram": {
+        "caption": "$16 an hour is $33,280 a year on paper. Here's what actually hits your bank. About $1,112 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #16anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-16/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-16/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-16/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-16/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-16/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-16/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $16 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #16anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-16/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-16/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-16/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-16/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-16/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-16/6.jpg"
+        ]
+      },
+      "text": "$16 an hour is $33,280 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,112 every two weeks, or $2,410 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $16 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $640 a week, $1,280 every two weeks, $2,773 a month, $33,280 a year.",
+        "Taxes per year: federal income tax $1,814, Social Security $2,063, Medicare $483, total $4,360.",
+        "Take-home: $1,112 every two weeks, $2,410 a month, $28,920 a year.",
+        "A sample split of one paycheck: save $166.85, invest $111.23, spend $834.25.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-35",
+      "marker": "$35 an hour",
+      "wage": 35,
+      "title": "What $35 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/35-an-hour/",
+      "instagram": {
+        "caption": "Making $35 an hour? Here's the real paycheck math. About $2,309 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #35anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-35/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-35/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-35/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-35/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-35/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-35/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $35 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #35anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-35/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-35/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-35/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-35/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-35/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-35/6.jpg"
+        ]
+      },
+      "text": "$35 an hour is $72,800 a year on paper. After federal income tax, Social Security and Medicare, it's about $2,309 every two weeks, or $5,004 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $35 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $1,400 a week, $2,800 every two weeks, $6,067 a month, $72,800 a year.",
+        "Taxes per year: federal income tax $7,186, Social Security $4,514, Medicare $1,056, total $12,755.",
+        "Take-home: $2,309 every two weeks, $5,004 a month, $60,045 a year.",
+        "A sample split of one paycheck: save $346.41, invest $230.94, spend $1,732.07.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-19",
+      "marker": "$19 an hour",
+      "wage": 19,
+      "title": "What $19 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/19-an-hour/",
+      "instagram": {
+        "caption": "What $19 an hour actually takes home in 2026. About $1,305 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #19anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-19/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-19/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-19/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-19/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-19/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-19/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $19 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #19anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-19/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-19/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-19/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-19/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-19/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-19/6.jpg"
+        ]
+      },
+      "text": "$19 an hour is $39,520 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,305 every two weeks, or $2,828 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $19 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $760 a week, $1,520 every two weeks, $3,293 a month, $39,520 a year.",
+        "Taxes per year: federal income tax $2,562, Social Security $2,450, Medicare $573, total $5,586.",
+        "Take-home: $1,305 every two weeks, $2,828 a month, $33,934 a year.",
+        "A sample split of one paycheck: save $195.78, invest $130.52, spend $978.87.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-40",
+      "marker": "$40 an hour",
+      "wage": 40,
+      "title": "What $40 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/40-an-hour/",
+      "instagram": {
+        "caption": "$40 an hour is $83,200 a year on paper. Here's what actually hits your bank. About $2,591 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #40anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-40/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-40/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-40/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-40/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-40/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-40/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $40 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #40anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-40/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-40/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-40/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-40/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-40/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-40/6.jpg"
+        ]
+      },
+      "text": "$40 an hour is $83,200 a year on paper. After federal income tax, Social Security and Medicare, it's about $2,591 every two weeks, or $5,613 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $40 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $1,600 a week, $3,200 every two weeks, $6,933 a month, $83,200 a year.",
+        "Taxes per year: federal income tax $9,474, Social Security $5,158, Medicare $1,206, total $15,839.",
+        "Take-home: $2,591 every two weeks, $5,613 a month, $67,361 a year.",
+        "A sample split of one paycheck: save $388.62, invest $259.08, spend $1,943.12.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-21",
+      "marker": "$21 an hour",
+      "wage": 21,
+      "title": "What $21 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/21-an-hour/",
+      "instagram": {
+        "caption": "Making $21 an hour? Here's the real paycheck math. About $1,434 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #21anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-21/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-21/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-21/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-21/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-21/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-21/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $21 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #21anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-21/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-21/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-21/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-21/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-21/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-21/6.jpg"
+        ]
+      },
+      "text": "$21 an hour is $43,680 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,434 every two weeks, or $3,106 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $21 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $840 a week, $1,680 every two weeks, $3,640 a month, $43,680 a year.",
+        "Taxes per year: federal income tax $3,062, Social Security $2,708, Medicare $633, total $6,403.",
+        "Take-home: $1,434 every two weeks, $3,106 a month, $37,277 a year.",
+        "A sample split of one paycheck: save $215.06, invest $143.37, spend $1,075.30.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-28",
+      "marker": "$28 an hour",
+      "wage": 28,
+      "title": "What $28 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/28-an-hour/",
+      "instagram": {
+        "caption": "What $28 an hour actually takes home in 2026. About $1,884 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #28anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-28/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-28/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-28/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-28/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-28/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-28/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $28 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #28anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-28/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-28/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-28/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-28/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-28/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-28/6.jpg"
+        ]
+      },
+      "text": "$28 an hour is $58,240 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,884 every two weeks, or $4,081 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $28 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $1,120 a week, $2,240 every two weeks, $4,853 a month, $58,240 a year.",
+        "Taxes per year: federal income tax $4,809, Social Security $3,611, Medicare $844, total $9,264.",
+        "Take-home: $1,884 every two weeks, $4,081 a month, $48,976 a year.",
+        "A sample split of one paycheck: save $282.55, invest $188.37, spend $1,412.77.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-23",
+      "marker": "$23 an hour",
+      "wage": 23,
+      "title": "What $23 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/23-an-hour/",
+      "instagram": {
+        "caption": "$23 an hour is $47,840 a year on paper. Here's what actually hits your bank. About $1,562 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #23anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-23/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-23/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-23/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-23/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-23/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-23/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $23 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #23anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-23/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-23/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-23/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-23/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-23/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-23/6.jpg"
+        ]
+      },
+      "text": "$23 an hour is $47,840 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,562 every two weeks, or $3,385 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $23 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $920 a week, $1,840 every two weeks, $3,987 a month, $47,840 a year.",
+        "Taxes per year: federal income tax $3,561, Social Security $2,966, Medicare $694, total $7,221.",
+        "Take-home: $1,562 every two weeks, $3,385 a month, $40,619 a year.",
+        "A sample split of one paycheck: save $234.34, invest $156.23, spend $1,171.72.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-50",
+      "marker": "$50 an hour",
+      "wage": 50,
+      "title": "What $50 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/50-an-hour/",
+      "instagram": {
+        "caption": "Making $50 an hour? Here's the real paycheck math. About $3,154 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #50anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-50/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-50/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-50/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-50/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-50/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-50/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $50 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #50anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-50/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-50/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-50/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-50/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-50/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-50/6.jpg"
+        ]
+      },
+      "text": "$50 an hour is $104,000 a year on paper. After federal income tax, Social Security and Medicare, it's about $3,154 every two weeks, or $6,833 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $50 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $2,000 a week, $4,000 every two weeks, $8,667 a month, $104,000 a year.",
+        "Taxes per year: federal income tax $14,050, Social Security $6,448, Medicare $1,508, total $22,006.",
+        "Take-home: $3,154 every two weeks, $6,833 a month, $81,994 a year.",
+        "A sample split of one paycheck: save $473.04, invest $315.36, spend $2,365.22.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-24",
+      "marker": "$24 an hour",
+      "wage": 24,
+      "title": "What $24 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/24-an-hour/",
+      "instagram": {
+        "caption": "What $24 an hour actually takes home in 2026. About $1,627 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #24anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-24/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-24/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-24/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-24/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-24/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-24/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $24 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #24anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-24/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-24/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-24/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-24/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-24/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-24/6.jpg"
+        ]
+      },
+      "text": "$24 an hour is $49,920 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,627 every two weeks, or $3,524 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $24 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $960 a week, $1,920 every two weeks, $4,160 a month, $49,920 a year.",
+        "Taxes per year: federal income tax $3,810, Social Security $3,095, Medicare $724, total $7,629.",
+        "Take-home: $1,627 every two weeks, $3,524 a month, $42,291 a year.",
+        "A sample split of one paycheck: save $243.99, invest $162.66, spend $1,219.92.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-45",
+      "marker": "$45 an hour",
+      "wage": 45,
+      "title": "What $45 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/45-an-hour/",
+      "instagram": {
+        "caption": "$45 an hour is $93,600 a year on paper. Here's what actually hits your bank. About $2,872 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #45anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-45/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-45/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-45/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-45/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-45/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-45/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $45 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #45anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-45/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-45/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-45/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-45/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-45/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-45/6.jpg"
+        ]
+      },
+      "text": "$45 an hour is $93,600 a year on paper. After federal income tax, Social Security and Medicare, it's about $2,872 every two weeks, or $6,223 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $45 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $1,800 a week, $3,600 every two weeks, $7,800 a month, $93,600 a year.",
+        "Taxes per year: federal income tax $11,762, Social Security $5,803, Medicare $1,357, total $18,922.",
+        "Take-home: $2,872 every two weeks, $6,223 a month, $74,678 a year.",
+        "A sample split of one paycheck: save $430.83, invest $287.22, spend $2,154.17.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-26",
+      "marker": "$26 an hour",
+      "wage": 26,
+      "title": "What $26 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/26-an-hour/",
+      "instagram": {
+        "caption": "Making $26 an hour? Here's the real paycheck math. About $1,755 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #26anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-26/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-26/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-26/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-26/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-26/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-26/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $26 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #26anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-26/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-26/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-26/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-26/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-26/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-26/6.jpg"
+        ]
+      },
+      "text": "$26 an hour is $54,080 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,755 every two weeks, or $3,803 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $26 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $1,040 a week, $2,080 every two weeks, $4,507 a month, $54,080 a year.",
+        "Taxes per year: federal income tax $4,310, Social Security $3,353, Medicare $784, total $8,447.",
+        "Take-home: $1,755 every two weeks, $3,803 a month, $45,633 a year.",
+        "A sample split of one paycheck: save $263.27, invest $175.51, spend $1,316.35.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-32",
+      "marker": "$32 an hour",
+      "wage": 32,
+      "title": "What $32 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/32-an-hour/",
+      "instagram": {
+        "caption": "What $32 an hour actually takes home in 2026. About $2,141 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #32anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-32/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-32/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-32/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-32/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-32/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-32/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $32 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #32anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-32/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-32/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-32/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-32/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-32/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-32/6.jpg"
+        ]
+      },
+      "text": "$32 an hour is $66,560 a year on paper. After federal income tax, Social Security and Medicare, it's about $2,141 every two weeks, or $4,638 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $32 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $1,280 a week, $2,560 every two weeks, $5,547 a month, $66,560 a year.",
+        "Taxes per year: federal income tax $5,813, Social Security $4,127, Medicare $965, total $10,905.",
+        "Take-home: $2,141 every two weeks, $4,638 a month, $55,655 a year.",
+        "A sample split of one paycheck: save $321.09, invest $214.06, spend $1,605.43.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-27",
+      "marker": "$27 an hour",
+      "wage": 27,
+      "title": "What $27 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/27-an-hour/",
+      "instagram": {
+        "caption": "$27 an hour is $56,160 a year on paper. Here's what actually hits your bank. About $1,819 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #27anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-27/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-27/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-27/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-27/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-27/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-27/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $27 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #27anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-27/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-27/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-27/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-27/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-27/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-27/6.jpg"
+        ]
+      },
+      "text": "$27 an hour is $56,160 a year on paper. After federal income tax, Social Security and Medicare, it's about $1,819 every two weeks, or $3,942 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $27 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $1,080 a week, $2,160 every two weeks, $4,680 a month, $56,160 a year.",
+        "Taxes per year: federal income tax $4,559, Social Security $3,482, Medicare $814, total $8,855.",
+        "Take-home: $1,819 every two weeks, $3,942 a month, $47,305 a year.",
+        "A sample split of one paycheck: save $272.91, invest $181.94, spend $1,364.56.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    },
+    {
+      "id": "hourly-60",
+      "marker": "$60 an hour",
+      "wage": 60,
+      "title": "What $60 an hour actually takes home (2026 estimate)",
+      "page": "https://payday-math-site-production.up.railway.app/60-an-hour/",
+      "instagram": {
+        "caption": "Making $60 an hour? Here's the real paycheck math. About $3,714 every two weeks after federal taxes. (Estimate: single filer, 40 hours a week, no state income tax.) Swipe for the full math.\n\nComment your hourly wage and I'll run yours next.\n\nI'm a college student and I built Payday Planner to do this for any paycheck. It's free: search \"Payday Planner\" on the App Store.\n\n#paycheck #takehomepay #hourlywage #budgeting #personalfinance #moneytips #60anhour",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-60/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-60/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-60/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-60/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-60/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/feed/hourly-60/6.jpg"
+        ]
+      },
+      "tiktok": {
+        "caption": "What $60 an hour actually takes home in 2026 (estimate: single filer, no state income tax). Comment your wage and I'll do yours. I built Payday Planner to do this math for any paycheck. Free on the App Store. #paycheck #takehomepay #60anhour #budgeting #moneytok",
+        "images": [
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-60/1.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-60/2.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-60/3.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-60/4.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-60/5.jpg",
+          "https://raw.githubusercontent.com/pearceg2333-maker/payday-slides/main/slides/hourly/tall/hourly-60/6.jpg"
+        ]
+      },
+      "text": "$60 an hour is $124,800 a year on paper. After federal income tax, Social Security and Medicare, it's about $3,714 every two weeks, or $8,047 a month. (Estimate: single filer, 40 hours a week, no state income tax.)",
+      "alt": [
+        "Title card: $60 an hour, what you actually take home. 2026 estimate for a single filer in a state with no income tax.",
+        "Before taxes at 40 hours: $2,400 a week, $4,800 every two weeks, $10,400 a month, $124,800 a year.",
+        "Taxes per year: federal income tax $18,686, Social Security $7,738, Medicare $1,810, total $28,233.",
+        "Take-home: $3,714 every two weeks, $8,047 a month, $96,567 a year.",
+        "A sample split of one paycheck: save $557.12, invest $371.41, spend $2,785.58.",
+        "Closing card: I am a college student and I built an app that does this math for any paycheck. Payday Planner, free on the App Store. Estimates only, not tax advice."
+      ]
+    }
+  ]
+}
