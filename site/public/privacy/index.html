@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Payday Planner Privacy</title>
+<meta name="description" content="Privacy policy for the Payday Planner iPhone app. Data Not Collected: everything you enter stays on your phone.">
+<link rel="canonical" href="https://payday-math-site-production.up.railway.app/privacy/">
+<style>
+  /* Layout: one readable column on check-paper ground, the app's split ribbon as the only ornament */
+  :root {
+    --paper: #E8EEE7;
+    --surface: #F6F9F5;
+    --ink: #16233F;
+    --ink-soft: #56627A;
+    --rule: #CBD5CA;
+    --save: #2E6B4E;
+    --invest: #3446C4;
+    --spend: #C08526;
+    --tax: #7D4F7A;
+    --display: "Bricolage Grotesque", ui-rounded, system-ui, sans-serif;
+    --body: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --paper: #101826; --surface: #172235; --ink: #E6ECF4; --ink-soft: #9AA8BD; --rule: #2A3850;
+      --save: #5BAE86; --invest: #7D8CF0; --spend: #E0A84E; --tax: #B985B5; color-scheme: dark;
+    }
+  }
+  :root[data-theme="dark"] {
+    --paper: #101826; --surface: #172235; --ink: #E6ECF4; --ink-soft: #9AA8BD; --rule: #2A3850;
+    --save: #5BAE86; --invest: #7D8CF0; --spend: #E0A84E; --tax: #B985B5; color-scheme: dark;
+  }
+  body {
+    background: var(--paper); color: var(--ink); font-family: var(--body);
+    font-size: 17px; line-height: 1.6;
+    padding-left: max(16px, env(safe-area-inset-left, 0px));
+    padding-right: max(16px, env(safe-area-inset-right, 0px));
+    padding-block: 40px 64px;
+  }
+  main { max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 28px; }
+  .ribbon { display: flex; height: 14px; border-radius: 4px; overflow: hidden; width: 160px; gap: 2px; }
+  .ribbon span:nth-child(1) { flex: 20; background: var(--save); }
+  .ribbon span:nth-child(2) { flex: 10; background: var(--invest); }
+  .ribbon span:nth-child(3) { flex: 70; background: var(--spend); }
+  header { display: flex; flex-direction: column; gap: 14px; }
+  h1 { font-family: var(--display); font-weight: 800; font-size: clamp(2rem, 6vw, 2.75rem); line-height: 1.1; letter-spacing: -0.02em; margin: 0; text-wrap: balance; }
+  .meta { color: var(--ink-soft); font-size: 15px; margin: 0; }
+  .summary { background: var(--surface); border: 1px solid var(--rule); border-radius: 14px; padding: 20px 22px; font-size: 18px; margin: 0; }
+  section { display: flex; flex-direction: column; gap: 8px; }
+  h2 { font-family: var(--display); font-weight: 600; font-size: 1.3rem; margin: 0; letter-spacing: -0.01em; }
+  p, ul { margin: 0; }
+  ul { padding-left: 1.2em; display: flex; flex-direction: column; gap: 6px; }
+  .email { font-weight: 600; user-select: all; }
+  a { color: var(--invest); }
+  a:focus-visible { outline: 2px solid var(--invest); outline-offset: 2px; }
+  footer { color: var(--ink-soft); font-size: 14px; border-top: 1px solid var(--rule); padding-top: 16px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="ribbon" aria-hidden="true"><span></span><span></span><span></span></div>
+    <h1>Payday Planner privacy policy</h1>
+    <p class="meta">Effective October 21, 2026. Updated December 4, 2026.</p>
+  </header>
+
+  <p class="summary">Payday Planner doesn't collect, store, or share any of your information. Everything you enter is saved only on your iPhone. The one exception is the tax calculator, which sends the numbers you type to work out an estimate and keeps nothing afterward.</p>
+
+  <section id="what-you-enter">
+    <h2>What you enter and where it lives</h2>
+    <p>When you use the app you may enter paycheck amounts, where a paycheck came from, the percentages for your split, spending items and the purchases you log, the names, balances and goals of savings and investing accounts you type in, and your payday schedule. This information is saved only in the app's storage on your device. It is never sent to us or to anyone else.</p>
+  </section>
+
+  <section id="tax-calculator">
+    <h2>Tax calculator</h2>
+    <p>When you use the tax calculator, the numbers you enter (such as your income, tips, side-gig earnings, filing status and state tax rate) are sent securely to our server, which passes them to our calculation partner, Quotix, to work out your estimate. These numbers are used only to return your estimate. They are not stored by us or by Quotix, and they are not linked to your name, account or device. Quotix keeps a basic record that a calculation happened (the time and whether it succeeded) for up to 90 days, with no numbers and no IP address. If you're offline, the estimate is calculated on your phone and nothing is sent.</p>
+  </section>
+
+  <section id="what-we-dont-do">
+    <h2>What the app doesn't do</h2>
+    <ul>
+      <li>No accounts, sign-ups, or logins.</li>
+      <li>No connection to your bank or any financial account.</li>
+      <li>No analytics, tracking, or advertising.</li>
+      <li>No third-party services that keep your data. Quotix only uses tax calculator numbers to return your estimate, as described above.</li>
+      <li>No selling or sharing of data, because there's no data to share.</li>
+    </ul>
+  </section>
+
+  <section id="purchases">
+    <h2>Payday Pro purchases</h2>
+    <p>Payday Pro subscriptions are sold and billed by Apple through your Apple ID. Apple processes the payment; we never see or receive your payment details. The app only checks with Apple whether your subscription is active.</p>
+  </section>
+
+  <section id="reminders">
+    <h2>Reminders</h2>
+    <p>If you turn on payday reminders, the app schedules notifications on your iPhone using Apple's local notification system. They're created and stored on your device; nothing is sent to us or to a push notification service. You can turn reminders off in the app or in iPhone Settings at any time.</p>
+  </section>
+
+  <section id="links">
+    <h2>Links to other sites</h2>
+    <p>The Learn tab links to free guides on government websites such as the IRS, FDIC, SEC (Investor.gov), CFPB, and Bureau of Labor Statistics. Those links open in your browser, and those sites have their own privacy policies. The app doesn't tell them anything about you.</p>
+  </section>
+
+  <section id="deleting">
+    <h2>Deleting your data</h2>
+    <p>You can delete a single paycheck from its detail screen, remove a transaction, spending item or account on the Money tab, or erase everything from the Split tab with Erase all data. Deleting the app also removes all of its data from your device. Tax calculator numbers are never kept off your device, so there's nothing to delete anywhere else.</p>
+  </section>
+
+  <section id="projections">
+    <h2>About projections and estimates</h2>
+    <p>The app's projections and tax estimates are based on the assumptions you set. They aren't financial or tax advice, and real results can be higher or lower.</p>
+  </section>
+
+  <section id="children">
+    <h2>Children</h2>
+    <p>The app doesn't knowingly collect information from anyone, including children under 13.</p>
+  </section>
+
+  <section id="changes">
+    <h2>Changes to this policy</h2>
+    <p>If the app ever starts collecting information, this page will be updated before that change ships, with a new effective date.</p>
+  </section>
+
+  <section id="support">
+    <h2>Support and contact</h2>
+    <p>Questions, bug reports, or feature ideas: email <span class="email">pearceg2333@gmail.com</span>.</p>
+  </section>
+
+  <footer>Payday Planner is built and maintained by Pearce Goodison.</footer>
+</main>
+</body>
+</html>
