@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Payday Planner Privacy</title>
-<meta name="description" content="Privacy policy for the Payday Planner iPhone app. Data Not Collected: everything you enter stays on your phone.">
+<meta name="description" content="Privacy policy for the Payday Planner iPhone app.">
 <link rel="canonical" href="https://payday-math-site-production.up.railway.app/privacy/">
 <style>
   /* Layout: one readable column on check-paper ground, the app's split ribbon as the only ornament */
@@ -62,19 +62,31 @@
   <header>
     <div class="ribbon" aria-hidden="true"><span></span><span></span><span></span></div>
     <h1>Payday Planner privacy policy</h1>
-    <p class="meta">Effective October 21, 2026. Updated December 4, 2026.</p>
+    <p class="meta">Effective October 21, 2026. Updated December 7, 2026.</p>
   </header>
 
-  <p class="summary">Payday Planner doesn't collect, store, or share any of your information. Everything you enter is saved only on your iPhone. The one exception is the tax calculator, which sends the numbers you type to work out an estimate and keeps nothing afterward.</p>
+  <p class="summary">Payday Planner doesn't collect information we can read. Everything you enter is saved on your iPhone. Three features use the internet: the tax calculator sends the numbers you type to work out an estimate and keeps nothing afterward; money news downloads the same short list for everyone; and the household budget, if you choose to use it, shares entries with the people you invite in a scrambled form that we cannot read.</p>
 
   <section id="what-you-enter">
     <h2>What you enter and where it lives</h2>
-    <p>When you use the app you may enter paycheck amounts, where a paycheck came from, the percentages for your split, spending items and the purchases you log, the names, balances and goals of savings and investing accounts you type in, and your payday schedule. This information is saved only in the app's storage on your device. It is never sent to us or to anyone else.</p>
+    <p>When you use the app you may enter paycheck amounts, where a paycheck came from, the percentages for your split, spending items and the purchases you log, the names, balances and goals of savings and investing accounts you type in, and your payday schedule. This information is saved only in the app's storage on your device. It is never sent to us or to anyone else. The hourly pay calculator also works entirely on your phone.</p>
   </section>
 
   <section id="tax-calculator">
     <h2>Tax calculator</h2>
     <p>When you use the tax calculator, the numbers you enter (such as your income, tips, side-gig earnings, filing status and state tax rate) are sent securely to our server, which passes them to our calculation partner, Quotix, to work out your estimate. These numbers are used only to return your estimate. They are not stored by us or by Quotix, and they are not linked to your name, account or device. Quotix keeps a basic record that a calculation happened (the time and whether it succeeded) for up to 90 days, with no numbers and no IP address. If you're offline, the estimate is calculated on your phone and nothing is sent.</p>
+  </section>
+
+  <section id="household">
+    <h2>Household budget</h2>
+    <p>The household budget is optional. If you start or join a household, the entries you add to it (the name you choose, what you say you're bringing in, bills, budgets and purchases) are encrypted on your phone before they are sent, using a key that exists only in the invite and on the phones of the people who joined. Our server stores those encrypted entries so the other members' phones can fetch them. We do not have the key, so we cannot read names, amounts or anything else in a household, and we could not hand them to anyone.</p>
+    <p>There are no accounts. The server does not receive your name, email, phone number, Apple ID, device ID or location. Along with the encrypted entries it keeps a random household number, a scrambled pass that proves a phone holds the invite, a count of entries, and the month the household was last used. Requests are counted by internet address for a short time, in memory only, to stop abuse; addresses are not stored.</p>
+    <p>Anyone who has the invite can read and add to that household, so share it only with people who belong in it. Any member can choose "Erase for everyone", which deletes the household from our server straight away. Households that go unused for 13 months are deleted. The rest of the app (your paychecks, split, accounts and spending) is not shared with a household unless you type it in there yourself.</p>
+  </section>
+
+  <section id="money-news">
+    <h2>Money news</h2>
+    <p>The Learn tab downloads a short list of money news items from our server. It is the same list for everyone, and the request says nothing about you. Nothing is stored about the request.</p>
   </section>
 
   <section id="what-we-dont-do">
@@ -83,8 +95,8 @@
       <li>No accounts, sign-ups, or logins.</li>
       <li>No connection to your bank or any financial account.</li>
       <li>No analytics, tracking, or advertising.</li>
-      <li>No third-party services that keep your data. Quotix only uses tax calculator numbers to return your estimate, as described above.</li>
-      <li>No selling or sharing of data, because there's no data to share.</li>
+      <li>No third-party services that can read your data. Quotix only uses tax calculator numbers to return your estimate, as described above. Our server runs on Cloudflare, which stores the household budget's encrypted entries for us and cannot read them either.</li>
+      <li>No selling or sharing of data. We have nothing readable to sell or share.</li>
     </ul>
   </section>
 
