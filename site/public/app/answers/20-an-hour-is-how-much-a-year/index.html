@@ -14,7 +14,7 @@
 analytics.init({ projectKey: 'hck_pk_qlbbQ5k35lLu1tCHKFCWSpb2-VCUjhfU', site: 'landing', requestBatching: false, install: { framework: 'web', agent: 'claude-code' } });</script>
 </head><body><nav class="nav solid"><div class="wrap">
 <a class="brand" href="../.././"><img src="../../img/icon.png" alt="">Payday Planner</a>
-<ul><li><a href="../../#how" class="">How it works</a></li><li><a href="../../answers/" class="on">Money answers</a></li><li><a href="/">Pay calculator</a></li><li><a href="../../#pricing" class="">Pricing</a></li><li><a href="../../#privacy" class="">Privacy</a></li></ul>
+<ul><li><a href="../../#how" class="">How it works</a></li><li><a href="../../answers/" class="on">Money answers</a></li><li><a href="/">Pay calculator</a></li><li class="bloglink" hidden><a href="/blog" class="">Blog</a></li><li><a href="../../#pricing" class="">Pricing</a></li><li><a href="../../#privacy" class="">Privacy</a></li></ul>
 <a class="btn dark small cta" href="https://apps.apple.com/app/id6825474971">Get the app</a></div></nav>
 <main class="article"><div class="wrap">
 <article>
@@ -63,4 +63,4 @@ analytics.init({ projectKey: 'hck_pk_qlbbQ5k35lLu1tCHKFCWSpb2-VCUjhfU', site: 'l
 <div><h5>Answers</h5><ul><li><a href="../../answers/#paychecks">Paychecks & pay</a></li><li><a href="../../answers/#budgeting">Budgeting</a></li><li><a href="../../answers/#saving">Saving</a></li><li><a href="../../answers/#investing">Investing</a></li></ul></div>
 <div><h5>Company</h5><ul><li><a href="/privacy/">Privacy policy</a></li><li><a href="/">Pay calculator</a></li></ul></div>
 <p class="fine">Examples and calculator results are estimates for education, not financial or tax advice. Pay figures are before taxes unless a page says otherwise. Investment returns are not guaranteed. This site has no ads. It counts visits with HeyCatch analytics, which sets a cookie; see the privacy policy. &copy; 2026 Payday Planner.</p>
-</div></footer></body></html>
+</div></footer><script>fetch('/blog/has-posts').then(r=>r.ok?r.json():null).then(d=>{if(d&&d.posts)document.querySelectorAll('.bloglink').forEach(l=>l.hidden=false)}).catch(()=>{})</script></body></html>

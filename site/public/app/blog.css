@@ -1,0 +1,42 @@
+/* Blog pages (rendered by site/blog/server.mjs). Uses the tokens in site.css. */
+.blog-hero{padding:80px 0 24px}
+.blog-hero h1{font-size:56px;margin:18px 0 14px}
+.blog-hero .lede{max-width:640px}
+.posts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;padding:24px 0 100px}
+.post-card{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;display:flex;flex-direction:column;transition:border-color .15s,transform .15s}
+.post-card:hover{border-color:#B8B09B;transform:translateY(-1px)}
+.post-card img{width:100%;aspect-ratio:16/9;object-fit:cover;background:var(--paper)}
+.post-card .pc{padding:24px 26px 26px;display:flex;flex-direction:column;flex:1}
+.post-card h2{font-size:23px;line-height:1.25;margin:12px 0 0}
+.post-card .meta{margin-top:auto;padding-top:20px}
+.empty{padding:20px 0 120px;color:var(--gray);font-size:18px}
+.pager{display:flex;gap:12px;justify-content:center;padding:0 0 100px}
+.pager a{height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:12px;border:1px solid var(--line);font-weight:600;background:var(--card)}
+
+.post{padding:56px 0 40px}
+.post .wrap{max-width:760px}
+.post h1{font-size:50px;margin:20px 0 16px}
+.post .hero-img{width:100%;border-radius:22px;margin:32px 0 8px;aspect-ratio:16/9;object-fit:cover;background:var(--paper)}
+.post .body{margin-top:28px;font-size:18px;line-height:1.7;color:var(--ink2)}
+.post .body>*+*{margin-top:18px}
+.post .body h2{font-size:32px;margin-top:48px;color:var(--ink)}
+.post .body h3{font-size:23px;margin-top:36px;color:var(--ink)}
+.post .body h4{font:600 18px var(--sans);margin-top:28px;color:var(--ink)}
+.post .body a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.post .body ul,.post .body ol{padding-left:24px}
+.post .body li+li{margin-top:8px}
+.post .body blockquote{border-left:3px solid var(--green);padding:4px 0 4px 20px;font-family:var(--serif);font-size:21px;color:var(--ink)}
+.post .body img{border-radius:16px;margin:8px 0}
+.post .body table{font-size:16px}
+.post .body th,.post .body td{border-top:1px solid var(--line);padding:12px 10px;text-align:left}
+.post .body code{font:500 15px var(--mono);background:var(--paper);padding:2px 6px;border-radius:6px}
+.post .body pre{background:var(--paper);padding:16px 18px;border-radius:14px;overflow-x:auto}
+.post .body hr{border:0;border-top:1px solid var(--line);margin:36px 0}
+.post .back{display:inline-block;margin-top:48px;font-weight:600;color:var(--green)}
+.tablewrap{overflow-x:auto}
+
+@media (max-width:820px){
+  .blog-hero{padding:40px 0 8px} .blog-hero h1{font-size:38px}
+  .posts{grid-template-columns:1fr;padding-bottom:72px}
+  .post{padding:28px 0 24px} .post h1{font-size:34px} .post .body{font-size:17px} .post .body h2{font-size:26px}
+}
