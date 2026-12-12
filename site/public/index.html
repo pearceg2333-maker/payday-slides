@@ -1,9 +1,9 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Payday Math: what your paycheck actually takes home (2026)</title><meta name="description" content="Free 2026 take-home pay calculator. Enter your hourly wage or salary and see your paycheck after federal taxes, with pages for every wage from $10 to $100 an hour.">
+<title>Payday Math: your 2026 paycheck before and after taxes</title><meta name="description" content="Free 2026 paycheck calculator by Payday Planner. Enter your hourly wage or salary and see your paycheck before taxes and after federal taxes, with pages for every wage from $10 to $100 an hour.">
 <link rel="canonical" href="https://payday-math-site-production.up.railway.app/"><link rel="icon" href="/icon.png">
 <meta name='impact-site-verification' value='6aa3042d-db3a-4e4b-b406-d9bdad8b6cd9'>
 <meta name="apple-itunes-app" content="app-id=6825474971">
-<meta property="og:title" content="Payday Math: what your paycheck actually takes home (2026)"><meta property="og:description" content="Free 2026 take-home pay calculator. Enter your hourly wage or salary and see your paycheck after federal taxes, with pages for every wage from $10 to $100 an hour."><meta property="og:type" content="website"><meta property="og:url" content="https://payday-math-site-production.up.railway.app/"><meta property="og:image" content="https://payday-math-site-production.up.railway.app/icon-512.png">
+<meta property="og:title" content="Payday Math: your 2026 paycheck before and after taxes"><meta property="og:description" content="Free 2026 paycheck calculator by Payday Planner. Enter your hourly wage or salary and see your paycheck before taxes and after federal taxes, with pages for every wage from $10 to $100 an hour."><meta property="og:type" content="website"><meta property="og:url" content="https://payday-math-site-production.up.railway.app/"><meta property="og:image" content="https://payday-math-site-production.up.railway.app/icon-512.png">
 <style>
 @font-face{font-family:Caslon;font-weight:700;font-display:swap;src:url(/fonts/caslon-700.ttf)}
 @font-face{font-family:Plex;font-weight:500;font-display:swap;src:url(/fonts/plex-500.ttf)}
@@ -55,9 +55,9 @@ footer p{margin:0 0 10px}
 @media(max-width:520px){th,td{padding:8px 3px}td{font-size:13.5px}th{font-size:10.5px;letter-spacing:.04em}.card{padding:16px 14px 6px}.cta{flex-wrap:wrap}.cta .go{margin-left:0}nav a{margin-left:0;margin-right:14px}.two{grid-template-columns:1fr}}
 </style></head><body>
 <header class="top"><div class="wrap"><a class="brand" href="/"><img src="/icon.png" alt="" width="34" height="34">PAYDAY MATH</a>
-<nav><a href="/#hourly">Hourly</a><a href="/#salary">Salary</a><a href="/tax-on-tips/">Tips</a><a href="/side-gig-taxes/">Side gigs</a></nav></div></header>
-<main class="wrap"><p class="eye">2026 · free · no sign-up</p><h1>What does your paycheck actually take home?</h1>
-<p>Type in your hourly pay or salary and see what lands in your bank after taxes. It uses the 2026 federal tax tables, the same math as the <a href="https://apps.apple.com/app/id6825474971">Payday Planner</a> app.</p>
+<nav><a href="/app/">Payday Planner app</a><a href="/#hourly">Hourly</a><a href="/#salary">Salary</a><a href="/tax-on-tips/">Tips</a><a href="/side-gig-taxes/">Side gigs</a></nav></div></header>
+<main class="wrap"><p class="eye">2026 · free · no sign-up</p><h1>What is your paycheck before and after taxes?</h1>
+<p>Type in your hourly pay or salary and see what lands in your bank after taxes. It uses the 2026 federal tax tables, the same math as the <a href="/app/">Payday Planner</a> app. Payday Math is a free tool from Payday Planner.</p>
 <form class="card calc" id="calc" onsubmit="return false">
 <div class="seg" role="radiogroup" aria-label="Pay type"><label><input type="radio" name="mode" value="hour" checked><span>HOURLY</span></label><label><input type="radio" name="mode" value="year"><span>SALARY</span></label></div>
 <div class="two"><div><label for="amount" id="amtlabel">Hourly pay</label><input id="amount" name="amount" type="number" inputmode="decimal" min="0" step="0.25" value="20"></div>
@@ -65,9 +65,9 @@ footer p{margin:0 0 10px}
 <label for="status">Filing status</label><select id="status" name="status"><option value="single">Single</option><option value="mfj">Married, joint</option><option value="mfs">Married, separate</option><option value="hoh">Head of household</option></select>
 <label for="state">State income tax: <span id="statev">0%</span></label><input id="state" name="state" type="range" min="0" max="12" step="0.5" value="0">
 <p class="soft small">Leave it at 0% in Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming.</p>
-<div class="lab" style="margin-top:8px">Take-home every 2 weeks</div><div class="big" id="o-check" aria-live="polite">$0</div>
+<div class="lab" style="margin-top:8px">After taxes, every 2 weeks</div><div class="big" id="o-check" aria-live="polite">$0</div>
 <div class="row "><span>Pay before taxes, per year</span><b><span id="o-gross">$0</span></b></div><div class="row "><span>Federal income tax</span><b><span id="o-fed">$0</span></b></div><div class="row "><span>Social Security and Medicare</span><b><span id="o-fica">$0</span></b></div><div class="row "><span>State income tax</span><b><span id="o-state">$0</span></b></div>
-<div class="row total"><span>Take-home per year</span><b><span id="o-net">$0</span></b></div><div class="row "><span>Per month</span><b><span id="o-month">$0</span></b></div><div class="row "><span>Per week</span><b><span id="o-week">$0</span></b></div>
+<div class="row total"><span>After taxes, per year</span><b><span id="o-net">$0</span></b></div><div class="row "><span>Per month</span><b><span id="o-month">$0</span></b></div><div class="row "><span>Per week</span><b><span id="o-week">$0</span></b></div>
 </form>
 <a class="cta" href="https://apps.apple.com/app/id6825474971"><img src="/icon.png" alt="" width="64" height="64"><div><b>Now decide where that paycheck goes</b><span>Payday Planner splits every paycheck into save, invest and spend. Free on the App Store.</span></div><span class="go">GET THE APP</span></a>
 <h2 id="hourly">By hourly wage</h2><p class="soft small">Each page has the full breakdown: weekly, monthly and yearly pay, every tax, and part-time hours.</p>

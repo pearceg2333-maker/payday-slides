@@ -111,6 +111,20 @@ section{padding:120px 0}
 .checks li{display:flex;gap:12px;align-items:center;color:#E3E7EA;font-size:16px}
 .checks li:before{content:"";width:20px;height:20px;border-radius:50%;flex:none;background:#2D5A4A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.6 2.6L14 7.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
 
+/* pricing */
+.plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:980px}
+.plan{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px 34px 32px;display:flex;flex-direction:column}
+.plan .price{font:700 52px/1 var(--serif);letter-spacing:-.02em;margin:16px 0 8px}
+.plan .price small{font:500 18px var(--sans);color:var(--gray);margin-left:4px;letter-spacing:0}
+.plan .per{color:var(--gray);font-size:15px;line-height:1.5;margin-bottom:20px}
+.plan ul{list-style:none;display:grid;gap:12px;margin-bottom:26px;font-size:15.5px;color:var(--ink2)}
+.plan li{display:flex;gap:10px;line-height:1.45}
+.plan li:before{content:"✓";color:var(--green);font-weight:700;flex:none}
+.plan .appstore{margin-top:auto;align-self:flex-start}
+.plan.pro{background:var(--green);border-color:var(--green);color:#fff}
+.plan.pro .eyebrow{color:#BFE0CF} .plan.pro .price small,.plan.pro .per{color:#CFE0D7} .plan.pro ul{color:#EAF3EE} .plan.pro li:before{color:#BFE0CF}
+.plan .safe{margin-top:auto;font-size:14px;line-height:1.5;color:#D9E8E0;border-top:1px solid rgba(255,255,255,.18);padding-top:18px}
+
 /* answers preview */
 .topics{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .topic{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 28px 18px}
@@ -240,6 +254,7 @@ aside .sticky{position:sticky;top:104px;display:grid;gap:18px}
   .phones{height:auto;gap:12px} .phones .phone{width:46%} .phones .p2{margin-top:40px}
   .phone{border-radius:34px;padding:6px} .phone .screen{border-radius:29px}
   section{padding:72px 0} .features,.topics{grid-template-columns:1fr} .privacy .wrap,.founder .wrap{grid-template-columns:1fr;gap:36px} .label{justify-self:start}
+  .plans{grid-template-columns:1fr} .plan{padding:28px 24px}
   .final{padding:0 0 72px} .final .card{grid-template-columns:1fr;padding:40px 28px} .final h2{font-size:34px}
   footer .wrap{grid-template-columns:1fr 1fr} .hub-hero h1{font-size:38px} .hub .group{grid-template-columns:1fr;gap:20px} .qa{grid-template-columns:1fr} .hub .side{position:static}
   .founder blockquote{font-size:22px}
