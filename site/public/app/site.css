@@ -111,6 +111,16 @@ section{padding:120px 0}
 .checks li{display:flex;gap:12px;align-items:center;color:#E3E7EA;font-size:16px}
 .checks li:before{content:"";width:20px;height:20px;border-radius:50%;flex:none;background:#2D5A4A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 10.5l2.6 2.6L14 7.5' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/20px no-repeat}
 
+/* reviews */
+.reviews{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.reviews figure{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 28px 24px;display:flex;flex-direction:column}
+.reviews .stars{color:var(--green);font-size:15px;letter-spacing:2px}
+.reviews h3{margin:12px 0 10px;font-size:21px}
+.reviews blockquote{font-size:16px;line-height:1.6;color:var(--ink2);margin-bottom:22px}
+.reviews figcaption{margin-top:auto;font:500 12px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--gray)}
+.allrev{margin-top:28px;font-weight:600;color:var(--green)}
+.allrev a:hover{text-decoration:underline}
+
 /* pricing */
 .plans{display:grid;grid-template-columns:1fr 1fr;gap:20px;max-width:980px}
 .plan{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:34px 34px 32px;display:flex;flex-direction:column}
@@ -254,7 +264,7 @@ aside .sticky{position:sticky;top:104px;display:grid;gap:18px}
   .phones{height:auto;gap:12px} .phones .phone{width:46%} .phones .p2{margin-top:40px}
   .phone{border-radius:34px;padding:6px} .phone .screen{border-radius:29px}
   section{padding:72px 0} .features,.topics{grid-template-columns:1fr} .privacy .wrap,.founder .wrap{grid-template-columns:1fr;gap:36px} .label{justify-self:start}
-  .plans{grid-template-columns:1fr} .plan{padding:28px 24px}
+  .plans,.reviews{grid-template-columns:1fr} .plan{padding:28px 24px}
   .final{padding:0 0 72px} .final .card{grid-template-columns:1fr;padding:40px 28px} .final h2{font-size:34px}
   footer .wrap{grid-template-columns:1fr 1fr} .hub-hero h1{font-size:38px} .hub .group{grid-template-columns:1fr;gap:20px} .qa{grid-template-columns:1fr} .hub .side{position:static}
   .founder blockquote{font-size:22px}
