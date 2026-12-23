@@ -22,8 +22,11 @@ http://www.getpaydayplanner.com:8080 {
 	# The marketing pages used to sit under /app/.
 	@app path /app /app/*
 	handle @app {
-		uri strip_prefix /app
-		redir https://getpaydayplanner.com{uri} 301
+		# route keeps this order; otherwise Caddy redirects before stripping /app and loops.
+		route {
+			uri strip_prefix /app
+			redir https://getpaydayplanner.com{uri} 301
+		}
 	}
 	encode gzip
 	# HeyCatch short links (one character): 302 to the Payday Planner landing page with UTM tags. Top-level redir runs before the handle blocks below.
