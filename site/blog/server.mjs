@@ -8,7 +8,7 @@ import sanitizeHtml from 'sanitize-html';
 const PORT = Number(process.env.BLOG_PORT || 3000);
 const API = (process.env.HEYCATCH_API_BASE || 'https://api.heycatch.ai/v1').replace(/\/$/, '');
 const KEY = process.env.HEYCATCH_API_KEY || '';
-const SITE = (process.env.SITE_URL || 'https://payday-math-site-production.up.railway.app').replace(/\/$/, '');
+const SITE = (process.env.SITE_URL || 'https://getpaydayplanner.com').replace(/\/$/, '');
 const SRV = process.env.SRV_DIR || '/srv';
 const TTL = 120_000;
 const PER_PAGE = 24;
@@ -91,7 +91,7 @@ const clean = (html) => sanitizeHtml(html || '', {
 
 function page({ title, desc, path, type = 'website', image = '', jsonLd = '', lang = 'en', main, hasPosts, robots = '' }) {
   const url = `${SITE}${path}`;
-  const img = image || `${SITE}/app/img/icon.png`;
+  const img = image || `${SITE}/img/icon.png`;
   const head = [
     `<title>${esc(title)}</title>`,
     desc ? `<meta name="description" content="${esc(desc)}">` : '',
@@ -135,7 +135,7 @@ async function post(req, res, slug) {
   const main = `<article class="post"><div class="wrap">
 <div class="crumbs"><a href="/blog">Blog</a></div>
 <h1>${esc(a.title)}</h1>
-<div class="meta"><img src="/app/img/icon.png" alt=""><span>By Payday Planner</span>${meta(a) ? '<span>·</span>' + meta(a) : ''}</div>
+<div class="meta"><img src="/img/icon.png" alt=""><span>By Payday Planner</span>${meta(a) ? '<span>·</span>' + meta(a) : ''}</div>
 ${img ? `<img class="hero-img" src="${esc(img)}" alt="">` : ''}
 <div class="body">${clean(a.content_html)}</div>
 <a class="back" href="/blog">← All articles</a>

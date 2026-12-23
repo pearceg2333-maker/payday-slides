@@ -3,11 +3,11 @@
 > Payday Planner: Save & Invest is a free iPhone app for students, teens and first-job workers. It splits each paycheck into savings, investing and spending and shows the exact transfers to make. No bank login, no account. Apple App Privacy label: Data Not Collected. Payday Pro (optional): $2.99/month, $19.99/year with a 7-day free trial, or $39.99 once (US prices).
 
 - App Store: https://apps.apple.com/app/id6825474971
-- Product page: https://payday-math-site-production.up.railway.app/app/
-- Money answers (50 common paycheck, budgeting and saving questions): https://payday-math-site-production.up.railway.app/app/answers/
-- Payday Math, free 2026 paycheck calculator before and after federal taxes, with a page for every hourly wage and salary: https://payday-math-site-production.up.railway.app/
-- Tax on tips: https://payday-math-site-production.up.railway.app/tax-on-tips/
-- Side gig taxes: https://payday-math-site-production.up.railway.app/side-gig-taxes/
-- Privacy policy: https://payday-math-site-production.up.railway.app/privacy/
+- Product page: https://getpaydayplanner.com/
+- Money answers (50 common paycheck, budgeting and saving questions): https://getpaydayplanner.com/answers/
+- Payday Math, free 2026 paycheck calculator before and after federal taxes, with a page for every hourly wage and salary: https://getpaydayplanner.com/calculator/
+- Tax on tips: https://getpaydayplanner.com/tax-on-tips/
+- Side gig taxes: https://getpaydayplanner.com/side-gig-taxes/
+- Privacy policy: https://getpaydayplanner.com/privacy/
 
 Figures are 2026 estimates for education, not tax advice. Pay figures are before taxes unless a page says otherwise.

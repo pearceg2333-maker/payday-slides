@@ -1,23 +1,49 @@
+# getpaydayplanner.com is the one real address (domain moved Dec 23 2026). The old Railway address and www send
+# visitors to the same page there for good (301), so old links in bios, the App Store and Google keep working.
+http://payday-math-site-production.up.railway.app:8080 {
+	# The old home page was the pay calculator, which now lives at /calculator/.
+	redir / https://getpaydayplanner.com/calculator/ 301
+	@app path /app /app/*
+	route @app {
+		uri strip_prefix /app
+		redir https://getpaydayplanner.com{uri} 301
+	}
+	route {
+		redir https://getpaydayplanner.com{uri} 301
+	}
+}
+
+http://www.getpaydayplanner.com:8080 {
+	redir https://getpaydayplanner.com{uri} 301
+}
+
 :8080 {
 	root * /srv
+	# The marketing pages used to sit under /app/.
+	@app path /app /app/*
+	handle @app {
+		uri strip_prefix /app
+		redir https://getpaydayplanner.com{uri} 301
+	}
 	encode gzip
 	# HeyCatch short links (one character): 302 to the Payday Planner landing page with UTM tags. Top-level redir runs before the handle blocks below.
-	redir /x /app/?utm_source=x&utm_campaign=heycatch&utm_content=x 302
-	redir /f /app/?utm_source=facebook&utm_campaign=heycatch&utm_content=f 302
-	redir /i /app/?utm_source=instagram&utm_campaign=heycatch&utm_content=i 302
-	redir /r /app/?utm_source=reddit&utm_campaign=heycatch&utm_content=r 302
-	redir /l /app/?utm_source=linkedin&utm_campaign=heycatch&utm_content=l 302
-	redir /t /app/?utm_source=tiktok&utm_campaign=heycatch&utm_content=t 302
-	redir /y /app/?utm_source=youtube&utm_campaign=heycatch&utm_content=y 302
-	redir /h /app/?utm_source=threads&utm_campaign=heycatch&utm_content=h 302
-	redir /p /app/?utm_source=pinterest&utm_campaign=heycatch&utm_content=p 302
+	redir /x /?utm_source=x&utm_campaign=heycatch&utm_content=x 302
+	redir /f /?utm_source=facebook&utm_campaign=heycatch&utm_content=f 302
+	redir /i /?utm_source=instagram&utm_campaign=heycatch&utm_content=i 302
+	redir /r /?utm_source=reddit&utm_campaign=heycatch&utm_content=r 302
+	redir /l /?utm_source=linkedin&utm_campaign=heycatch&utm_content=l 302
+	redir /t /?utm_source=tiktok&utm_campaign=heycatch&utm_content=t 302
+	redir /y /?utm_source=youtube&utm_campaign=heycatch&utm_content=y 302
+	redir /h /?utm_source=threads&utm_campaign=heycatch&utm_content=h 302
+	redir /p /?utm_source=pinterest&utm_campaign=heycatch&utm_content=p 302
 	# Every other single letter or digit (the platform letters above are left out so the rules never overlap).
 	@short path_regexp short ^/([abcdegjkmnoqsuvwz0-9])$
-	redir @short /app/?utm_campaign=heycatch&utm_content={re.short.1} 302
+	redir @short /?utm_campaign=heycatch&utm_content={re.short.1} 302
 	header /fonts/* Cache-Control "public, max-age=31536000, immutable"
 	header X-Content-Type-Options nosniff
 	# Blog and sitemap are rendered by the Node server in blog/ (articles from the HeyCatch API).
-	handle /blog* {
+	@blog path /blog /blog/*
+	handle @blog {
 		reverse_proxy 127.0.0.1:3000
 	}
 	handle /sitemap.xml {
