@@ -273,3 +273,8 @@ aside .sticky{position:sticky;top:104px;display:grid;gap:18px}
   .mobilebar div{flex:1;line-height:1.25} .mobilebar b{font:700 15px var(--serif);display:block} .mobilebar span{font-size:12px;color:#AEB6BF}
   .mobilebar a{background:#fff;color:var(--ink);font-weight:600;font-size:14px;padding:10px 16px;border-radius:11px}
 }
+.prose ul{margin:0 0 18px;padding-left:20px;color:var(--ink2)} .prose li{margin-bottom:9px}
+.prose .sources{font-size:14.5px;list-style:none;padding:0} .prose .sources a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
+.prose .scroll{overflow-x:auto}
+.prose .scroll td{white-space:nowrap}
+@media(max-width:560px){.prose .scroll table{font-size:14.5px}.prose .scroll td:first-child{white-space:normal}.prose .scroll td+td,.prose .scroll th+th{padding-left:10px}}
