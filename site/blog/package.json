@@ -1,8 +1,0 @@
-{
-  "name": "payday-blog",
-  "private": true,
-  "type": "module",
-  "dependencies": {
-    "sanitize-html": "2.17.0"
-  }
-}
