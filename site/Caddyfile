@@ -1,18 +1,5 @@
 # getpaydayplanner.com is the one real address (domain moved Dec 23 2026). The old Railway address and www send
 # visitors to the same page there for good (301), so old links in bios, the App Store and Google keep working.
-http://payday-math-site-production.up.railway.app:8080 {
-	# The old home page was the pay calculator, which now lives at /calculator/.
-	redir / https://getpaydayplanner.com/calculator/ 301
-	@app path /app /app/*
-	route @app {
-		uri strip_prefix /app
-		redir https://getpaydayplanner.com{uri} 301
-	}
-	route {
-		redir https://getpaydayplanner.com{uri} 301
-	}
-}
-
 http://www.getpaydayplanner.com:8080 {
 	redir https://getpaydayplanner.com{uri} 301
 }
@@ -25,7 +12,7 @@ http://www.getpaydayplanner.com:8080 {
 		# route keeps this order; otherwise Caddy redirects before stripping /app and loops.
 		route {
 			uri strip_prefix /app
-			redir https://getpaydayplanner.com{uri} 301
+			redir {uri} 302
 		}
 	}
 	encode gzip
