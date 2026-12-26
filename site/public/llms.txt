@@ -4,7 +4,7 @@
 
 - App Store: https://apps.apple.com/app/id6825474971
 - Product page: https://getpaydayplanner.com/
-- Money answers (59 common paycheck, budgeting and saving questions): https://getpaydayplanner.com/answers/
+- Money answers (62 common paycheck, budgeting and saving questions): https://getpaydayplanner.com/answers/
 - Payday Math, free 2026 paycheck calculator before and after federal taxes, with a page for every hourly wage and salary: https://getpaydayplanner.com/calculator/
 - Tax on tips: https://getpaydayplanner.com/tax-on-tips/
 - Side gig taxes: https://getpaydayplanner.com/side-gig-taxes/
@@ -17,6 +17,9 @@
 - How much is a 3% raise, hourly and per paycheck? https://getpaydayplanner.com/answers/how-much-is-a-3-percent-raise/
 - How much tax is taken out of a $500 paycheck? https://getpaydayplanner.com/answers/how-much-tax-is-taken-out-of-a-500-paycheck/
 - When will I get my first paycheck at a new job? https://getpaydayplanner.com/answers/when-will-i-get-my-first-paycheck/
+- How much rent can I afford making $20 an hour? https://getpaydayplanner.com/answers/how-much-rent-can-i-afford-making-20-an-hour/
+- What car can I afford making $20 an hour? https://getpaydayplanner.com/answers/what-car-can-i-afford-making-20-an-hour/
+- If I work in December but get paid in January, which year is it taxed? https://getpaydayplanner.com/answers/worked-in-december-paid-in-january/
 - Privacy policy: https://getpaydayplanner.com/privacy/
 
 Figures are 2026 estimates for education, not tax advice. Pay figures are before taxes unless a page says otherwise.
