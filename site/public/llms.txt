@@ -4,7 +4,7 @@
 
 - App Store: https://apps.apple.com/app/id6825474971
 - Product page: https://getpaydayplanner.com/
-- Money answers (74 common paycheck, budgeting and saving questions): https://getpaydayplanner.com/answers/
+- Money answers (77 common paycheck, budgeting and saving questions): https://getpaydayplanner.com/answers/
 - Payday Math, free 2026 paycheck calculator before and after federal taxes, with a page for every hourly wage and salary: https://getpaydayplanner.com/calculator/
 - Tax on tips: https://getpaydayplanner.com/tax-on-tips/
 - Side gig taxes: https://getpaydayplanner.com/side-gig-taxes/
@@ -32,6 +32,9 @@
 - Can I file taxes with my last pay stub? https://getpaydayplanner.com/answers/can-i-file-taxes-with-my-last-pay-stub/
 - How long does it take to save $10,000? https://getpaydayplanner.com/answers/how-long-does-it-take-to-save-10000/
 - How much should I save if I make $500 a week? https://getpaydayplanner.com/answers/how-much-should-i-save-if-i-make-500-a-week/
+- How much will I have if I save $100 a week? https://getpaydayplanner.com/answers/how-much-will-i-have-if-i-save-100-a-week/
+- Why do servers get taxed so much? https://getpaydayplanner.com/answers/why-do-servers-get-taxed-so-much/
+- Why is my paycheck less than it should be? https://getpaydayplanner.com/answers/why-is-my-paycheck-less-than-it-should-be/
 - Privacy policy: https://getpaydayplanner.com/privacy/
 
 Figures are 2026 estimates for education, not tax advice. Pay figures are before taxes unless a page says otherwise.
